@@ -93,7 +93,11 @@ export function Hero() {
     "Shopify",
     "BigCommerce",
   ],
-  focus: ["e-commerce", "APIs", "producto"],
+  focus: [
+    "e-commerce",
+    "APIs",
+    "producto",
+  ],
   now: "Somos Gente Digital",
   openToWork: true,
 };`}</code>
