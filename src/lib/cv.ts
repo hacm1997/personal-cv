@@ -73,7 +73,17 @@ export const experience: ExperienceItem[] = [
       "Consumo de APIs REST y GraphQL con React Query.",
       "Trabajo en Scrum con equipos de producto.",
     ],
-    stack: ["React", "Next.js", "TypeScript", "GraphQL", "React Query"],
+    stack: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node",
+      "NestJS",
+      "GraphQL",
+      "React Query",
+      "Docker",
+      "Tailwind",
+    ],
   },
   {
     company: "KRU 360",
@@ -83,8 +93,9 @@ export const experience: ExperienceItem[] = [
     summary:
       "Construcción de sitios, e-commerce y servicios: catálogo, campañas, blogs y cobros recurrentes, con pasarelas de pago.",
     highlights: [
-      "E-commerce como Multifiltros CTG, Versus y Home Olympus.",
-      "Servicios de producto, campañas, billing y suscripciones.",
+      "E-commerce como Multifiltros CTG, Versus y Home Olympus, también con WooCommerce.",
+      "Sistemas de agendamiento de citas y booking inmobiliario.",
+      "Servicios de producto, campañas, billing, microservicios y suscripciones.",
       "Integración de Wompi, Epayco y Mercado Pago.",
     ],
     stack: ["React", "Next.js", "Node", "NestJS", "PostgreSQL", "MySQL"],
@@ -95,8 +106,11 @@ export const experience: ExperienceItem[] = [
     period: "Nov 2024 — Dic 2024",
     location: "Bogotá, Colombia",
     summary: "Participación puntual como desarrollador semi senior en un equipo de producto.",
-    highlights: ["Entrega de funcionalidades en un ciclo corto de proyecto."],
-    stack: ["JavaScript", "TypeScript"],
+    highlights: [
+      "Entrega de funcionalidades en un ciclo corto de proyecto.",
+      "Trabajo con Laravel, PHP, Scrum y principios SOLID.",
+    ],
+    stack: ["Laravel", "PHP", "JavaScript", "TypeScript"],
   },
   {
     company: "Fado Solutions S.A.",
@@ -107,9 +121,9 @@ export const experience: ExperienceItem[] = [
       "Análisis de datos y desarrollo de agentes de comunicación con el ecosistema SAS para campañas de Movistar, Davivienda y Tuya.",
     highlights: [
       "SAS Studio y SAS Intelligent Decisioning.",
-      "Groovy, Spring Boot y Python para integraciones.",
+      "Groovy, Spring Boot, Python y Java para integraciones.",
     ],
-    stack: ["Python", "SAS", "Groovy", "Spring Boot"],
+    stack: ["Python", "Java", "SAS", "Groovy", "Spring Boot"],
   },
   {
     company: "REDTIC",
@@ -120,9 +134,10 @@ export const experience: ExperienceItem[] = [
       "Desarrollo web con Python, Django y JavaScript. Proyectos destacados para la Cámara de Comercio de Cartagena y la Gobernación de Bolívar.",
     highlights: [
       "Sitios institucionales y plataformas web a medida.",
+      "Sistemas de agendamiento de citas online, sitios desde cero y backends.",
       "Más de un año y medio en stack Python/Django en entorno laboral.",
     ],
-    stack: ["Python", "Django", "JavaScript", "WordPress"],
+    stack: ["Python", "Django", "Laravel", "PHP", "JavaScript", "WordPress", "MySQL"],
   },
 ];
 
@@ -138,7 +153,7 @@ export const skills: SkillGroup[] = [
   },
   {
     title: "Backend",
-    items: ["Node.js", "NestJS", "Python", "Django", "PHP", "Laravel", "GraphQL", "REST"],
+    items: ["Node.js", "NestJS", "Python", "Django", "PHP", "Laravel", "Java", "GraphQL", "REST"],
   },
   {
     title: "Datos",
@@ -146,7 +161,7 @@ export const skills: SkillGroup[] = [
   },
   {
     title: "Plataforma",
-    items: ["Shopify", "BigCommerce", "WordPress", "Prismic", "AWS S3", "Git", "Vercel"],
+    items: ["Shopify", "BigCommerce", "WordPress", "Prismic", "AWS S3", "Docker", "Git", "Vercel"],
   },
   {
     title: "Pagos e integraciones",
@@ -381,16 +396,44 @@ export const projects: Project[] = [
   },
 ];
 
-export const education = {
-  school: "Universidad Tecnológica de Bolívar",
-  degree: "Tecnólogo en desarrollo de aplicaciones web",
-  detail: "Web / Multimedia Management and Webmaster · Cartagena, Colombia",
-};
+export const education = [
+  {
+    school: "Universidad Tecnológica de Bolívar",
+    degree: "Ingeniería de Sistemas",
+    detail: "2024 · Cartagena, Colombia",
+  },
+  {
+    school: "Universidad Tecnológica de Bolívar",
+    degree: "Tecnólogo en desarrollo de aplicaciones web",
+    detail: "2018 · Web / Multimedia Management and Webmaster · Cartagena, Colombia",
+  },
+  {
+    school: "Colegio Militar Almirante Colón",
+    degree: "Bachiller académico",
+    detail: "2012 · Cartagena, Colombia",
+  },
+];
+
+export const courses = [
+  "Programación desde cero",
+  "Hacking ético",
+  "Desarrollo de apps",
+  "Patrones de diseño",
+  "Cisco Packet Tracer",
+  "Manejo de redes",
+  "Seminario de comunicación digital",
+];
+
+export const languages = [
+  { name: "Español", level: "Nativo" },
+  { name: "Inglés", level: "Básico" },
+];
 
 export const navItems = [
   { href: "#sobre-mi", label: "Sobre mí" },
   { href: "#experiencia", label: "Experiencia" },
   { href: "#skills", label: "Skills" },
   { href: "#proyectos", label: "Proyectos" },
+  { href: "#educacion", label: "Educación" },
   { href: "#contacto", label: "Contacto" },
 ];
