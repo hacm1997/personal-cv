@@ -16,12 +16,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Heiner Acosta Silgado · Full Stack Developer",
   description:
-    "CV y portafolio de Heiner Acosta Silgado, desarrollador Full Stack en Cartagena. Next.js, React, TypeScript, Node y e-commerce.",
+    "CV y portafolio de Heiner Acosta Silgado, desarrollador Full Stack en Cartagena. Next.js, React, TypeScript, Shopify, BigCommerce y e-commerce.",
   metadataBase: new URL("https://heiner-acosta.vercel.app"),
   openGraph: {
     title: "Heiner Acosta Silgado · Full Stack Developer",
     description:
-      "Landing CV de Heiner Acosta: experiencia, stack y proyectos en producto digital y e-commerce.",
+      "Landing CV de Heiner Acosta: experiencia, stack y proyectos en producto digital, Shopify y BigCommerce.",
     locale: "es_CO",
     type: "website",
   },

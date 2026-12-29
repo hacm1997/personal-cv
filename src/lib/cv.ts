@@ -16,6 +16,7 @@ export const profile = {
 export const roles = [
   "Full Stack Developer",
   "Next.js · React · TypeScript",
+  "Shopify · BigCommerce",
   "Node · NestJS · APIs",
   "E-commerce y producto digital",
 ];
@@ -24,7 +25,7 @@ export const about = {
   headline: "Construyo productos web de punta a punta.",
   paragraphs: [
     "Soy desarrollador Full Stack con más de 7 años de experiencia. Trabajo con Next.js, React, TypeScript, Node, NestJS, Python/Django y PHP/Laravel, y diseño APIs, e-commerce y plataformas que se mantienen en producción.",
-    "Hoy desarrollo en Somos Gente Digital: sitios, tiendas y aplicaciones para clientes en Colombia, Chile y el ecosistema educativo. Antes construí producto en IncubApp (Concert Plaza), plataformas y servicios en KRU 360, y proyectos para la Cámara de Comercio de Cartagena y la Gobernación de Bolívar.",
+    "Hoy desarrollo en Somos Gente Digital: sitios, tiendas y aplicaciones para clientes en Colombia, Chile y el ecosistema educativo. En el trabajo actual evoluciono e-commerce en Shopify y BigCommerce, con catálogo, checkout, pagos e integraciones. Antes construí producto en IncubApp (Concert Plaza), plataformas y servicios en KRU 360, y proyectos para la Cámara de Comercio de Cartagena y la Gobernación de Bolívar.",
     "Me interesa el detalle de la experiencia, el rendimiento y dejar sistemas claros: desde el frontend hasta la integración de pagos, CMS y datos.",
   ],
   stats: [
@@ -52,9 +53,9 @@ export const experience: ExperienceItem[] = [
     period: "Sep 2025 — Actualidad",
     location: "Colombia · Remoto",
     summary:
-      "Desarrollo y soporte de productos digitales para marcas y operaciones reales: e-commerce, sitios con CMS, apps y plataformas en producción.",
+      "Desarrollo y soporte de productos digitales para marcas y operaciones reales. En el día a día trabajo e-commerce en Shopify y BigCommerce, además de sitios con CMS, apps y plataformas en producción.",
     highlights: [
-      "Evolución de e-commerce en Shopify y BigCommerce, con pagos, ERP y experiencia responsive.",
+      "Evolución de tiendas Shopify y BigCommerce: catálogo, checkout, pagos, ERP y experiencia responsive.",
       "Frontend y CMS con Next.js, React y Prismic en sitios de alto tráfico operativo.",
       "App del ecosistema Pleno para escaneo y procesamiento de hojas de evaluación.",
       "Motores de IA de feedback en IMPROVE / Santillana para ítems de evaluación.",

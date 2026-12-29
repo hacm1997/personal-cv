@@ -46,7 +46,7 @@ export function Hero() {
         </p>
         <p className="mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg">
           Full Stack en Cartagena. Diseño y construyo sitios, e-commerce y plataformas con
-          Next.js, React y TypeScript, desde la interfaz hasta las APIs y los pagos.
+          Next.js, React, TypeScript, Shopify y BigCommerce, desde la interfaz hasta las APIs y los pagos.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
@@ -66,7 +66,7 @@ export function Hero() {
           {[
             ["7+", "años"],
             ["Full", "stack"],
-            ["Next", "React"],
+            ["Shopify", "e-com"],
             ["CO", "remoto"],
           ].map(([value, label]) => (
             <div key={label} className="card-panel rounded-2xl px-3 py-3">
@@ -87,7 +87,12 @@ export function Hero() {
           <code>{`const heiner = {
   role: "Full Stack Developer",
   location: "Cartagena, CO",
-  stack: ["Next.js", "React", "Node"],
+  stack: [
+    "Next.js",
+    "React",
+    "Shopify",
+    "BigCommerce",
+  ],
   focus: ["e-commerce", "APIs", "producto"],
   now: "Somos Gente Digital",
   openToWork: true,
