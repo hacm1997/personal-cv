@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Heiner Acosta Silgado · Full Stack Developer",
   description:
     "CV y portafolio de Heiner Acosta Silgado, desarrollador Full Stack en Cartagena. Next.js, React, TypeScript, Node y e-commerce.",
-  metadataBase: new URL("https://personal-cv.vercel.app"),
+  metadataBase: new URL("https://heiner-acosta.vercel.app"),
   openGraph: {
     title: "Heiner Acosta Silgado · Full Stack Developer",
     description:

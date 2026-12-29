@@ -2,6 +2,8 @@
 
 Landing page tipo CV de [Heiner Acosta Silgado](https://www.linkedin.com/in/heineracostasilgado), desarrollador Full Stack.
 
+Sitio publicado: [https://heiner-acosta.vercel.app](https://heiner-acosta.vercel.app)
+
 ## Stack
 
 - Next.js
